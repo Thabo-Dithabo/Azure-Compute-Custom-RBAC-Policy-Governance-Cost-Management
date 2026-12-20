@@ -82,3 +82,17 @@ To prevent ongoing compute charges after verification, the virtual machine was d
 bash
 az vm deallocate --resource-group Tharong-RG-Project1 --name Tharong-ubuntu-VM --no-wait
 Use code with caution.
+
+The proof of the VM creation
+
+<img width="1030" height="527" alt="image" src="https://github.com/user-attachments/assets/e4591bf6-7eb4-47c5-adeb-a85674639b01" />
+
+<img width="1000" height="499" alt="download" src="https://github.com/user-attachments/assets/30b0c096-3732-4543-a770-cac3a8fa5d93" />
+<img width="1000" height="510" alt="download" src="https://github.com/user-attachments/assets/d1b5211d-ecd1-4862-b964-bd41f2408ea6" />
+
+<img width="1000" height="511" alt="download" src="https://github.com/user-attachments/assets/28beb00f-4f4e-4423-896f-3f01a35ae7f4" />
+<img width="1000" height="482" alt="download" src="https://github.com/user-attachments/assets/6ba65428-ee61-452b-9f52-86363205380b" />
+<img width="1000" height="483" alt="download" src="https://github.com/user-attachments/assets/2fc96628-951b-49f2-b3d4-aea8c6f1ea14" />
+
+
+
